@@ -1,0 +1,42 @@
+* {
+    font-family: "Montserrat", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: <weight>;
+        font-style: normal;
+}
+
+body {
+    background-color: rgb(141, 134, 134);
+}
+
+header {
+    background-image: url(./media/immagine1.png);
+    height: 60vh;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+
+h1{
+    color: white;
+    font-size: 50px;
+
+}
+
+
+.linkHome {
+    color: white;
+    text-decoration: none;
+}
+
+
+.btnArticle {
+    background-color: aquamarine;
+    color: black;
+}
+
+.btnArticle:hover {
+    background-color: blue;
+    color: white;
+}
